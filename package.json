@@ -1,0 +1,13 @@
+{
+  "name": "aternos-afk-bot",
+  "version": "1.0.0",
+  "description": "AFK bot to keep Aternos server online",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.7.0",
+    "mineflayer-auto-auth": "^1.0.0"
+  }
+}
